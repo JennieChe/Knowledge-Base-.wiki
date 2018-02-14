@@ -1,9 +1,7 @@
 <html>
-<head>
 
-<h2>Request</h2>
 <table>
-<table border="1" align="right"> 
+ 
 <tr>
 <th>Parameter</th>
 <th></th>
@@ -127,5 +125,4 @@
   </tr>
 </table>
 
-</body>
 </html>
