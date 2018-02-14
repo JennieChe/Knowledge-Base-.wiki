@@ -3,8 +3,7 @@
 <table>
  
 <tr>
-<th>Parameter</th>
-<th></th>
+ <td colspan="2">Parameter</td>
 <th>Description</th>
     <th>Mandatory</th>
     <th>Type</th>
