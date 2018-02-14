@@ -1,5 +1,9 @@
+<html>
+<head>
+
 <h2>Request</h2>
 <table>
+
  <tr>
   <th>Parameter</th>
     <th></th>
@@ -7,6 +11,7 @@
     <th>Mandatory</th>
     <th>Type</th>
   </tr>
+
   <tr>
    <th>bets</th>
     <th></th>
@@ -35,64 +40,92 @@
     <th>double</th>
   </tr>
  <tr>
-  <th>Parameter</th>
+  <th></th>
+    <th>displayOdds</th>
+    <th>Specifies the display odds for the bet in the player's oddstyle.</th>
+    <th>-</th>
+    <th>string</th>
+  </tr>
+ 
+ <tr>
+  <th></th>
+    <th>stake</th>
+    <th>Specifies the stake that has been set by a player for the specific bet.</th>
+    <th>YES</th>
+    <th>double</th>
+  </tr>
+ 
+ <tr>
+  <th></th>
+    <th>potentialReturns</th>
+    <th>Specifies the maximum amount that could be returned (including stake) to the player for this specific bet.</th>
+    <th>-</th>
+    <th>double</th>
+  </tr>
+
+ <tr>
+  <th>selections</th>
     <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
+    <th>Specifies an array of selections included in bets.</th>
+    <th>YES</th>
+    <th>array/body</th>
+  </tr>
+
+<tr>
+  <th></th>
+    <th>id</th>
+    <th>Specifies the identifier for the selection.</th>
+    <th>YES</th>
+    <th>string</th>
+  </tr>
+
+ <tr>
+  <th></th>
+    <th>odds</th>
+    <th>Specifies the calculation odds for the selection.</th>
+    <th>YES</th>
+    <th>double</th>
+  </tr>
+
+ <tr>
+  <th></th>
+    <th>displayOdds</th>
+    <th>Specifies the display odds for the selection in the player's oddstyle.</th>
+    <th>YES</th>
+    <th>string</th>
+  </tr>
+
+ <tr>
+  <th></th>
+    <th>points</th>
+    <th>Specifies the current handicap or totals value for the selection.</th>
+    <th>-</th>
+    <th>double</th>
+  </tr>
+
+<tr>
+<th></th>
+<th>displayName</th>
+<th>Specifies the display name of the selection that the site operator is using. Should include translations.</th>
+<th>-</th>
+<th>string</th>
+</tr>
+
+ <tr>
+  <th>oddstyle</th>
+    <th></th>
+    <th>Specifies the odds format for the player. The possible values are: american, decimal, fractional, hk, indo, malay.	</th>
+    <th>YES</th>
+    <th>string</th>
   </tr>
  <tr>
- <tr>
-  <th>Parameter</th>
+  <th>Authorization</th>
     <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
-  </tr>
- <tr>
- <tr>
-  <th>Parameter</th>
-    <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
-  </tr>
- <tr>
- <tr>
-  <th>Parameter</th>
-    <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
-  </tr>
- <tr>
- <tr>
-  <th>Parameter</th>
-    <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
-  </tr>
- <tr>
- <tr>
-  <th>Parameter</th>
-    <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
-  </tr>
- <tr>
-  <th>Parameter</th>
-    <th></th>
-    <th>Description</th>
-    <th>Mandatory</th>
-    <th>Type</th>
+    <th>The Header contains the JWT token. The format is “Bearer  [token]".</th>
+    <th>YES</th>
+    <th>header</th>
   </tr>
 </table>
 
 </body>
 </html>
-
-
-
-
